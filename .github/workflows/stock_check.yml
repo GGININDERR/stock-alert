@@ -1,11 +1,12 @@
 name: Stock Bot
 
 on:
-  schedule:
-    # 台股收盤:13:35 台灣時間 = 05:35 UTC (週一至週五)
-    - cron: '35 5 * * 1-5'
-    # 美股收盤:21:05 UTC (涵蓋 EDT/EST)
-    - cron: '5 21 * * 1-5'
+  # 2026-12-24 RAY 停用 Telegram 定時推播;要恢復就拿掉下面這段的「# 」
+  # schedule:
+  #   # 台股收盤:13:35 台灣時間 = 05:35 UTC (週一至週五)
+  #   - cron: '35 5 * * 1-5'
+  #   # 美股收盤:21:05 UTC (涵蓋 EDT/EST)
+  #   - cron: '5 21 * * 1-5'
   workflow_dispatch:
     inputs:
       command:
